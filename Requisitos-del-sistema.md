@@ -26,7 +26,7 @@ Si la versión es **21** o superior, no es necesario instalar nada más.
 
 ## Instalación de Java JDK 21
 
-### Opción recomendada (todas las plataformas)
+### Opción recomendada (**todas las plataformas**)
 
 Descarga el JDK oficial desde:
 
@@ -45,7 +45,7 @@ Cualquiera de estas opciones es válida, siempre que la versión sea **Java 21**
 
 1. Descarga el instalador del JDK 21.
 2. Ejecuta el instalador y sigue los pasos.
-3. Verifica la instalación con:
+3. Verifica la instalación usando la consola (Símbolo del sistema o Windows PowerShell).
 
 ```bash
 java --version
