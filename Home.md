@@ -53,6 +53,18 @@ En Linux, la apertura de puertos puede requerir permisos (ver sección de instal
 
 ***
 
+## Recursos útiles
+
+* Enlace a Gowin EDA (Necesario para el desarrollo RTL, la síntesis y la configuración del microcontrolador en un FPGA Tang Nano 9k) [aquí](https://www.gowinsemi.com/en/support/home/).
+* Enlace a documentación de Gowin EDA y su Programmer [aquí](https://www.gowinsemi.com/en/support/database/1860/).
+* Enlace a documentación de ISA (Arquitectura de Conjunto de Instrucciones) RV32I de RISC-V [aquí](https://docs.riscv.org/reference/isa/unpriv/rv32.html).
+
+Nota: 
+* Es necesaria la creación de una cuenta para descargar el software Gowin EDA.
+* Actualmente el microcontrolador y el Entorno de Desarrollo Tectuinno IDE tiene implementadas 15 instrucciones.
+
+***
+
 ## Soporte y contribuciones
 
 Si encuentras un problema o un comportamiento inesperado:
