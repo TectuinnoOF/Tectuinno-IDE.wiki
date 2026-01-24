@@ -1,5 +1,3 @@
-# Preguntas Frecuentes 
-
 ## No se detecta puerto COM
 
 > 1. Verifica que el dispositivo está conectado.
